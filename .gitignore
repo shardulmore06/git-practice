@@ -1,0 +1,17 @@
+# Temporary files
+*.tmp
+
+# Log files
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Build output
+target/
+node_modules/
+
+# IDE settings
+.vscode/
+.idea/
